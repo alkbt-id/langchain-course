@@ -1,0 +1,18 @@
+# Local virtual environment and environment variables
+.venv/
+.env
+.env.*
+!.env.example
+
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS metadata
+.DS_Store
